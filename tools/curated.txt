@@ -1,0 +1,150 @@
+# book | topic | start phrase … end phrase      (verbatim span located in the book)
+# append " | name" when the words belong to someone the author is quoting
+# book | topic | #hash                           (a whole paragraph, by sha1 prefix of its text)
+fawaid|time|إضاعة الوقت أشد من الموت … يقطعك عن الدنيا وأهلها
+fawaid|time|أعظم الربح في الدنيا … وأنفع لها في معادها
+fawaid|time|السنة شجرة … حلو الثمار من مرها
+fawaid|time|هلم إلى الدخول على الله … بالراحة واللذة والنعيم
+fawaid|heart|ما ضرب عبد بعقوبة … القلب القاسي
+fawaid|heart|قسوة القلب من أربعة أشياء … والمخالطة
+fawaid|heart|خراب القلب من الأمن … والذكر
+fawaid|heart|القلب يمرض كما يمرض … والإنابة والخدمة
+fawaid|desire|دافع الخطرة … فيصعب عليك الانتقال عنها
+fawaid|desire|الذنوب جراحات … وقع في مقتل
+fawaid|desire|من خلقه الله للجنة … تأتيه من الشهوات
+fawaid|desire|أصول الخطايا كلها ثلاثة … والظلم من الحسد
+fawaid|dunya|إذا استغنى الناس بالدنيا … غاية العز والرفعة
+fawaid|dunya|الدنيا مجاز والآخرة وطن … في الأوطان
+fawaid|dunya|إذا أصبح العبد وأمسى … ووكله إلى نفسه
+fawaid|love|من أعجب الأشياء أن تعرفه … راغب
+fawaid|love|لو صحت محبتك … بالحبيب
+fawaid|love|المحب يهرب إلى العزلة … والطفل إلى أمه
+fawaid|tawba|طوبى لمن أنصف ربه … والظلم في معاملته
+fawaid|tawba|اشتر نفسك … دنا الصباح
+fawaid|tawba|للعبد رب هو ملاقيه … قبل انتقاله إليه
+fawaid|tawba|يا مغرورا بالأماني … من معاصيه {ولا يخاف عقباها}
+fawaid|ikhlas|العمل بغير إخلاص … ولا ينفعه
+fawaid|ikhlas|أنفع العمل أن تغيب … بشهود المنة
+fawaid|ikhlas|من عرف نفسه اشتغل … عن هوى نفسه
+fawaid|ikhlas|أنفع الناس لك … على مضرتك ونقصك
+fawaid|ilm|عشرة أشياء ضائعة … بصلاح دنياك
+fawaid|ilm|لو نفع العلم بلا عمل … لما ذم المنافقين
+fawaid|sabr|الجاهل يشكو الله إلى الناس … شكوت من يرحمك
+fawaid|sabr|وسر التوكل وحقيقته … وتوكل القلب شيء
+fawaid|sabr|قال ابن سيرين سمعت شريحا يحلف بالله ما ترك عبد لله شيئا فوجد فقده … ورضاه عن ربه تعالى
+madarij|heart|في القلب شعث … في خلوته
+madarij|love|القلب في سيره إلى الله … لكل صائد وكاسر
+madarij|ikhlas|الدين كله خلق. فمن … في الدين
+madarij|love|إذا غرست شجرة المحبة … بسدرة المنتهى
+madarij|love|#f4a0f9
+madarij|love|وقوة الأنس وضعفه … أشد
+madarij|sabr|السخط باب الهم والغم … جنة الآخرة
+madarij|sabr|#98cd62
+madarij|heart|الخوف يثمر الورع … حياة القلب
+madarij|ikhlas|#669f40
+madarij|dhikr|#cb867c
+madarij|dhikr|فكما أن الجنة قيعان … وأساسها
+madarij|heart|كثرة النوم. فإنه يميت القلب … الغفلة والكسل
+madarij|dunya|الزهد سفر القلب … منازل الآخرة
+madarij|heart|وقيل: مجالسة العارف تدعوك … إلى النصيحة
+wabil|dhikr|سمعت شيخ الاسلام ابن تيمية قدس الله تعالى روحه يقول: الذكر … فارق الماء؟
+wabil|dhikr|#0a5737
+wabil|dhikr|فإن الغافل بينه وبين الله … إلا بالذكر
+wabil|dhikr|#c22312
+wabil|dhikr|فأفضل الذكر ما تواطأ … والسيئات
+wabil|dhikr|#633b43
+wabil|dhikr|#49c344
+wabil|dhikr|#7e5a7f
+wabil|sabr|ما يصنع أعدائي بي … سياحة | ابن تيمية
+wabil|heart|المحبوس من حبس … تعالى | ابن تيمية
+wabil|dunya|#e1e70e
+wabil|sabr|الصبر حبس النفس … ونحوه
+dawa|desire|حرمان العلم … ذلك النور
+dawa|desire|المعاصي تزرع أمثالها … وتزايدت الحسنات
+dawa|desire|#77eeca
+dawa|heart|#7c125f
+dawa|heart|الطاعة توجب القرب … قويت الوحشة
+dawa|heart|#605ebc
+dawa|desire|#32bb27
+dawa|heart|فإن طيب النفس … لنعيم البدن إليه
+dawa|desire|#6c9ef6
+dawa|desire|#1b63f8
+cudda|sabr|العبد فيه داعيان … هو الشكر
+cudda|sabr|والشكر يتعلق بالقلب … عن معاصيه
+cudda|sabr|فالصبر حبس النفس عن الجزع … وشق الثياب
+tariq|time|#ba40c4
+tariq|love|#f3666f
+tariq|love|#0bd61c
+tariq|tawba|#bd9b99
+tariq|desire|فخير الدنيا والآخرة بحذافيره … فى معصيته
+tariq|sabr|#4df229
+rawda|desire|من فسح لنفسه في اتباع … في قبره ومعاده
+rawda|desire|فالنظرة كأس من خمر … ذلك الشراب
+rawda|love|ومن الذكر الدال على صدق المحبة سبق ذكر المحبوب … ما ينام عليه
+lataif|tawba|#5c86be
+lataif|dhikr|#157022
+lataif|tawba|قال بعض السلف: أصبحوا تائبين … صباحا أو مساء
+lataif|tawba|#9dae5b
+lataif|tawba|#da81d0
+lataif|ikhlas|#06ffb5
+lataif|heart|#c88129
+lataif|tawba|#03d1ab
+lataif|time|#f8760d
+lataif|time|قال بعض السلف: كل يوم يعيش فيه المؤمن غنيمة … بالعمل الصالح
+lataif|death|الموتى في قبورهم … وبين العمل
+lataif|sabr|#4b3cc9
+lataif|night|#8f650c
+lataif|night|باع الحسن بن صالح … ردني ردني
+lataif|death|قال الحسن: إن هذا الموت قد أفسد … لا موت فيه
+lataif|dunya|إنما خلقت الدنيا … ونوقف معها
+lataif|time|الغنيمة الغنيمة بانتهاز … من عمل
+lataif|jannah|عباد الله هلموا … إلى وجهه كل حين
+lataif|tawba|يا شهر رمضان ترفق … يعتق
+lataif|dunya|#21ffee
+lataif|heart|المواعظ كالسياط … القلوب
+jami|heart|#07c27e
+jami|dunya|#157541
+jami|dunya|كل ما أصبت في الدنيا … فليس منها | أبو صفوان الرعيني
+jami|dunya|قال الحسن: الزهد في الدنيا يريح … والبدن
+jami|sabr|والفرق بين الرضا والصبر … زوال ذلك المؤلم
+jami|ikhlas|من اتقى الله فقد حفظ … والله الغني عنه
+jami|time|فالواجب على المؤمن المبادرة … بمرض أو موت
+rasail|night|قلوب المحبين كالجمرة … إلى أجسادها
+rasail|night|#5f31e5
+rasail|heart|#e385c2
+rasail|heart|أصل الخشوع هو … والأعضاء
+rasail|ilm|أصل الخشوع الحاصل … وجلاله وكماله
+rasail|ilm|#15ab46
+rasail|love|#dabbd4
+rasail|tawba|#3b79b3
+ikhlas|ikhlas|يا هذا اعبد الله لمراده منك … ما يريد مولاه
+ikhlas|desire|سئل الجنيد بم يستعان على غض البصر … من نظرك إليه
+sayd|time|ينبغي للإنسان أن يعرف شرف زمانه … والعمل
+sayd|ikhlas|إخواني! اسمعوا نصيحة … وحرمتكم
+sayd|desire|فلتلمحوا -رحمكم الله- عاقبة … موافقة النفس
+sayd|time|#4a88db
+sayd|tawba|فاللازم لك أن تلازم … بصيرا
+sayd|desire|#b9b45d
+sayd|death|الواجب على العاقل أخذ العدة … متى يستدعى؟
+mudhish|heart|ليس كل الخيل للسباق … ولا كل الطيور تحمل الكتب
+mudhish|tawba|ألا يا ثقيل النوم … الأمل حولاء
+mudhish|night|عصيت النهار فنمت بالليل … فاظلم قلبك
+mudhish|heart|القلب جوهر في معدن البدن … بتراب الغفلة
+mudhish|desire|كانت المعصية ساعة … لتذكارها دمع
+mudhish|heart|الجسم حاضر والقلب في شعب … في حلب
+bahr|dunya|#81594b
+bahr|dunya|لا يبيع الباقي بالفاني … ولسان ذاكر
+bahr|tawba|#17a800
+bahr|desire|فالصبر على الطاعة في الدنيا … على النار
+yaquta|tawba|#9b3914
+yaquta|death|#de7285
+yaquta|night|#d975ae
+yaquta|dhikr|لو عرف العبد من يناجي … وبين ربه
+yaquta|heart|فيا قاسي القلب … خف من غب معصيتك
+minhaj|heart|وقد علم أرباب القلوب … ومساقى الماء إليها
+minhaj|tawba|ومن المنجيات عشرة … والخشوع
+minhaj|dunya|فأحد أسباب ضعف حبه … ضرتان
+minhaj|sabr|فإنه لا يخلو من نعمة … من الصبر عليها
+ubudiyya|love|فإن القلب إذا ذاق طعم … ولا أطيب
+ubudiyya|love|والإنسان لا يترك محبوبا … بالخوف من الضرر
+ubudiyya|love|وكلما كان في القلب حب … لغير الله بحسب ذلك
