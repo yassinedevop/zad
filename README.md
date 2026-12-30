@@ -53,8 +53,12 @@ That question shaped the whole app.
 
 ## Get it
 
+**[⬇ Download the APK](https://github.com/yassinedevop/zad/releases/latest)**, open it on your Android phone (8 or newer) and allow the install.
+
+Or build it yourself:
+
 ```bash
-git clone <this repository> zad && cd zad/android
+git clone https://github.com/yassinedevop/zad.git && cd zad/android
 ./gradlew :app:assembleRelease        # needs the Android SDK
 adb install -r app/build/outputs/apk/release/app-release.apk
 ```
